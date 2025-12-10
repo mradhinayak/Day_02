@@ -110,4 +110,4 @@
   * ₹2,50,001 – ₹5,00,000 → 5%
   * ₹5,00,001 – ₹10,00,000 → 20%
   * Above ₹10,00,000 → 30%
-* 🔍 *Requires cumulative calculation using nested `if–else` or multiple slab loops.*
+* 🔍 *Requires cumulative calculation using nested `if–else` or multiple slab loops.
