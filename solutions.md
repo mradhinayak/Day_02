@@ -89,5 +89,23 @@ function checkVowels(char = '0'){
 # 5. Check if a Year is a Leap Year
 
 ```js
+//  Solution 5 Brute force
+function isLeapYear(year){
+    if(year % 400 === 0){
+        return true
+    } else if(year % 100 === 0) {
+        return false
+    } else if(year % 4 === 0) {
+        return true
+    }
+    return false
+}
 
+// Optimized solution
+function isLeapYear(year){
+    if(year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0)){
+        return true
+    }
+    return false
+}
 ```
