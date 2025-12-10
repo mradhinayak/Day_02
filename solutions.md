@@ -59,7 +59,29 @@ console.log(calculateElectricityBill(250))
 # 4. Check if a Character is a Vowel or Consonant
 
 ```js
-
+// Brute force solution
+function checkVowel(char = ''){
+    const charLowerCase = char.toLowerCase()
+    if(charLowerCase === 'a' ||
+        charLowerCase === 'e' ||
+        charLowerCase === 'i' ||
+        charLowerCase === 'o' ||
+        charLowerCase === 'u') {
+            return 'Vowel'
+        } else if(/[a-z]/.test(charLowerCase)){
+            return 'Consonant'
+        }
+        return 'Not a valid alphabet'
+}
+// Optimized solutin 4
+function checkVowels(char = '0'){
+    if('aeiou'.includes(char.toLowerCase()) && char !== ''){
+        return 'Vowel'
+    } else if(/[a-z]/.test(charLowerCase)){
+       return 'Consonant'
+    }
+    return 'Not a valid alphabet'
+}
 ```
 
 ---
